@@ -22,17 +22,25 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-- name: Set up Android SDK
-  uses: android-actions/setup-android@v4
-  with:
-    accept-android-sdk-licenses: true
-      
-        uses: android-actions/setup-android@v3
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+            accept-android-sdk-licenses: true
 
       - name: Extract project ZIP
         run: |
-          mkdir source
-          unzip dhw-mis.zip -d source
+            mkdir source
+            unzip dhw-mis.zip -d source
+  
+  
+    
+      
+        
+
+
+
+          
+        
 
       - name: Install Gradle
         uses: gradle/actions/setup-gradle@v4
